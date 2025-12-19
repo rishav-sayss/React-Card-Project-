@@ -1,0 +1,144 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  width: 100%;
+  padding: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+#left h2 {
+  font-size: 20px;
+  font-weight: 100;
+  color: rgb(151, 144, 144);
+}
+
+nav img {
+  width: 50px;
+}
+
+#right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#right i {
+  font-size: 20px;
+}
+
+#right h4 {
+  font-size: 20px;
+  border-bottom: 3px solid black;
+}
+
+.section {
+  width: 100%;
+  display: flex;
+  gap: 50px;
+}
+
+.leftside {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.leftside p {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  color: #7c7c7c;
+}
+
+.leftside #line {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  width: 1px;
+  height: 400px;
+  background-color: black;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.center .centertop {
+  display: flex;
+  gap: 20px;
+}
+
+.center .centertop .toptext p {
+  font-size: 40px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 100;
+
+}
+
+.center .centertop .toptext h4 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  color: #7c7c7c;
+}
+
+.center .centermid h1 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 100;
+  font-size: 200px;
+}
+
+.center .centermid p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #7c7c7c;
+}
+.center .centerbottom {
+  display: flex;
+  align-items: center;
+}
+.center .centerbottom h4{
+  color: #7c7c7c;
+  font-size: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+}
+
+.section img{
+  margin-left: 30px;
+  height: 600px;
+  object-fit: cover;
+}
+
+
